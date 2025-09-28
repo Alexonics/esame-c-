@@ -1,0 +1,6 @@
+@esame_c__HostAddress = http://localhost:5023
+
+GET {{esame_c__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
